@@ -1,5 +1,5 @@
 The IR Relay can be remote controlled via simple Serial Commands.
-Commands are single characters (no newline or carriage returns) to be sent with 115200 baud (8N1).
+Commands are single characters to be sent with *115200 baud (8N1)* to the Raspi's serial port.
 Each command eventually returns an Ascii response as defined in the table below.
  
 | Char  | Description | Returns String | Note | implemented in Version |
